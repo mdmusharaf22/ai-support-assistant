@@ -9,5 +9,10 @@ router.post('/login', authController.login);
 router.get('/me', authenticate, authController.getMe);
 router.put('/profile', authenticate, authController.updateProfile);
 router.post('/change-password', authenticate, authController.changePassword);
+// Test CI/CD
+router.get('/test-cicd', (req, res) => {
+  res.json({ message: 'Backend CI/CD is working! ✅', timestamp: new Date() });
+});
+
 
 export default router;

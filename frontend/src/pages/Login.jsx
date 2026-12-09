@@ -36,7 +36,7 @@ export default function Login() {
     <div className="auth-container">
       <div className="auth-card">
         <h1>AI Support Assistant</h1>
-        <h2>Login</h2>
+        <h2>Login - CI/CD Test ✅</h2>
         
         <form onSubmit={handleSubmit}>
           <div className="form-group">
